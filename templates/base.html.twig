@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>{% block title %}Symfony 2025{% endblock %} | Eventos</title>
+        <meta name="description" content="{% block metadesc %} Symfony 5{% endblock %}"/>
+            <link href="{{ asset('css/reset.css') }}" rel="stylesheet" type="text/css" />
+            <link href="{{ asset('css/960.css') }}" rel="stylesheet" type="text/css" />
+            <link href="{{ asset('css/main.css') }}" rel="stylesheet" type="text/css" />
+        {% block stylesheet %} 
+        {% endblock %}
+
+        <link rel="shortcut icon" href="{{ asset('favicon.ico') }}" />
+    </head>   
+
+    <body id="{% block pageid %}{% endblock %}">
+        <header>
+            <div class="container_16">
+                {% block header %}
+                {% endblock %}
+            </div>
+        </header>
+        <div class="container_16">    
+            {% block contenido %}
+            {% endblock %}
+            <footer>
+                {% block footer %}
+                    <a href="{{ path('app_estatica',{ 'pagina': 'licencia'}) }}">
+                    &copy; {{ 'now' | date('Y') }} - Curso Desarrollo de Aplicaciones con Symfony 5</a>
+                    <a href="{{ path('app_estatica',{ 'pagina': 'privacidad'}) }}"> Privacidad </a>
+                    <a href="{{ path('app_estatica',{ 'pagina': 'condiciones'}) }}"> Condiciones </a>
+                {% endblock %}
+            </footer>
+        </div>
+        {% block javascripts %}
+        {% endblock %}
+    </body>
+</html>
+

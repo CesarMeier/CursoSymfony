@@ -1,0 +1,42 @@
+{% extends "base.html.twig" %}
+
+{% block header %}
+<h1 class="grid_5"><a href="#RUTA_A_PORTADA">Symfony 2025</a></h1>
+<nav class="grid_11"> 
+    <ul> 
+        <li><a href="#RUTA_A_EVENTOS">Eventos</a></li>
+        <li><a href="#RUTA_A_DISERTANTES">Disertantes</a></li>
+        <li><a href="#RUTA_A_CONSULTA">Consulta</a></li>
+    </ul>
+</nav>
+{% endblock %}
+
+{% block body %}
+<article id="contenido">
+
+<section id="principal" class="grid_12">
+{% block contenido %}
+{% endblock %}
+</section>
+
+<section id="lateral" class="grid_4">
+{% block lateral %}
+<div class="usuario">
+</div>
+
+<p> lorem ipsum dolor sit amet, <strong> consectetur adipiscing elit. </strong> Maecenas in pulvinar neque. Nulla finibus lobortis pulvinar. </p>
+<p> Donec a consectetur nulla. Nulla posuere sapien vitae lectus suscipit, et pulvinar nisi tincidunt. </p>
+
+<h3>Ventajas de asistir</h3>
+<ul>
+    <li>Conocer gente</li>
+    <li>Aprender cosas nuevas</li>
+    <li>Comer gratis</li>
+    <li>Aprender cosas nuevas</li>
+    <li>Comer gratis</li>
+</ul>
+{% endblock %}
+</section>
+
+</article>
+{% endblock %}

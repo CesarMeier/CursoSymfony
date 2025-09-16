@@ -1,0 +1,19 @@
+{% extends 'layout.html.twig' %}
+
+{% block title %} Listado {% endblock %} 
+
+{% block metadesc %} Listado {% endblock %}
+
+{% block pageid %} Pagina {% endblock %}
+
+{% block contenido %} 
+
+{% for tipo, mensajes in app.session.flashbag.all() %}
+    {% for mensaje in mensajes %}
+        <div class="alert alert-{{ tipo == 'success' ? 'success' : (tipo == 'error' ? 'danger' : 'info') }}">
+            {{ mensaje }}
+        </div>
+    {% endfor %}
+{% endfor %}
+
+{% endblock %}
